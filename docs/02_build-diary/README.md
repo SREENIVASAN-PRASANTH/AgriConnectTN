@@ -8,6 +8,7 @@ I'm learning Java, Spring Boot, Docker and Git by building AgriConnect TN, a pre
 | [2](part-02_2026-11-25_branch-and-flyway.pdf) | 25 Nov 2026 | A safe branch and a database I control | Working on a branch, Flyway migrations, the checksum mismatch error, organising commits and docs | _add link_ |
 | [3](part-03_2026-11-27_error-handling-and-interview-prep.pdf) | 27 Nov 2026 | One shape for every error | Swagger UI, global error handling with Problem Details, the missing @RestControllerAdvice, plus 18 interview questions with detailed answers | _add link_ |
 | [4](part-04_2026-11-28_profiles-and-secrets.pdf) | 28 Nov 2026 | One app, many places to run it | Dev and prod profiles, secrets in environment variables, fail fast, reading healthy and failed logs, plus 14 interview questions with answers | _add link_ |
+| [5](part-05_2026-11-30_startup-config-checks.pdf) | 30 Nov 2026 | An app that checks itself before it starts | Checked settings with @ConfigurationProperties and @Validated, a prod-only guard against a local database, three typos and a wrong prediction, plus 12 interview questions with answers | _add link_ |
 
 ## How the files are named
 
